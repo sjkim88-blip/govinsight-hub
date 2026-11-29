@@ -2429,46 +2429,17 @@
     ]
   },
   {
-    "id": "hk_2026112113827",
-    "name": "\"SK하닉 통째로 산다\"…AI 노린 손정의 '1350조 계획' 폭로",
+    "id": "hk_202611275204",
+    "name": "\"한때 100만대 넘게 팔았는데\"…현대차, 중국서 다시 승부수",
     "sub": "",
     "perProject": "",
     "totalBudget": "-",
     "ministry": "",
     "agency": "한경",
     "deadline": "",
-    "pubDate": "2026-11-21",
+    "pubDate": "2026-11-29",
     "src": "한경",
-    "url": "https://www.hankyung.com/article/2026112113827",
-    "tags": [
-      {
-        "text": "#한경",
-        "type": "agency"
-      },
-      {
-        "text": "#AI",
-        "type": "domain"
-      }
-    ],
-    "axis": "산업별 뉴스",
-    "category": "AI",
-    "sz": "small",
-    "domain": [
-      "AI·피지컬AI R&D"
-    ]
-  },
-  {
-    "id": "hk_2026112113257",
-    "name": "젠슨 황 사임 뒤 잇단 폭로…이사회엔 거짓 해명, 직원들엔 폭언",
-    "sub": "",
-    "perProject": "",
-    "totalBudget": "-",
-    "ministry": "",
-    "agency": "한경",
-    "deadline": "",
-    "pubDate": "2026-11-21",
-    "src": "한경",
-    "url": "https://www.hankyung.com/article/2026112113257",
+    "url": "https://www.hankyung.com/article/202611275204g",
     "tags": [
       {
         "text": "#한경",
@@ -2476,37 +2447,13 @@
       }
     ],
     "axis": "산업별 뉴스",
-    "category": "반도체·전자",
-    "sz": "small",
-    "domain": []
-  },
-  {
-    "id": "hk_2026112004536",
-    "name": "이재용의 원픽…\"될 사람이 됐다\" 엔비디아 뚫은 30년 삼성맨",
-    "sub": "",
-    "perProject": "",
-    "totalBudget": "-",
-    "ministry": "",
-    "agency": "한경",
-    "deadline": "",
-    "pubDate": "2026-11-21",
-    "src": "한경",
-    "url": "https://www.hankyung.com/article/2026112004536",
-    "tags": [
-      {
-        "text": "#한경",
-        "type": "agency"
-      }
-    ],
-    "axis": "IT회사 동향",
-    "region": "global",
-    "company": "엔비디아",
+    "category": "모빌리티·자동차",
     "sz": "small",
     "domain": []
   },
   {
     "id": "hk_202611274274",
-    "name": "\"요즘 중국 여행 뜬다는데\"…양양서 상하이 직항길 열린다",
+    "name": "금요일 퇴근하고 바로 상하이 간다…강원도민에 '희소식'",
     "sub": "",
     "perProject": "",
     "totalBudget": "-",
@@ -3446,25 +3393,29 @@
     "domain": []
   },
   {
-    "id": "hk_202611235278",
-    "name": "\"이러다 잠들겠는데?\"…덩치는 산만한 '회장님 車'의 반전 매력",
+    "id": "hk_202611297077",
+    "name": "두께 빼먹은 中 철강, 한국 시장 파고든다…“6㎜라더니 5.1㎜”",
     "sub": "",
     "perProject": "",
     "totalBudget": "-",
     "ministry": "",
     "agency": "한경",
     "deadline": "",
-    "pubDate": "2026-11-24",
+    "pubDate": "2026-11-29",
     "src": "한경",
-    "url": "https://www.hankyung.com/article/202611235278g",
+    "url": "https://www.hankyung.com/article/202611297077i",
     "tags": [
       {
         "text": "#한경",
         "type": "agency"
+      },
+      {
+        "text": "#철강",
+        "type": "domain"
       }
     ],
     "axis": "산업별 뉴스",
-    "category": "모빌리티·자동차",
+    "category": "철강",
     "sz": "small",
     "domain": []
   },
@@ -3930,6 +3881,60 @@
     "domain": []
   },
   {
+    "id": "itcog_AI타임스_0dcedd9075",
+    "axis": "IT회사 동향",
+    "name": "텐센트, AI 추론 가속 기술 'DFly2' 오픈소스로 공개...처리량 최대 81% 증가",
+    "sub": "",
+    "perProject": "",
+    "totalBudget": "-",
+    "ministry": "",
+    "agency": "AI타임스",
+    "deadline": "",
+    "pubDate": "2026-11-29",
+    "src": "AI타임스",
+    "region": "global",
+    "company": "텐센트",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=217904",
+    "tags": [
+      {
+        "text": "#AI타임스",
+        "type": "agency"
+      },
+      {
+        "text": "#AI",
+        "type": "domain"
+      }
+    ],
+    "sz": "small",
+    "domain": [
+      "AI·피지컬AI R&D"
+    ]
+  },
+  {
+    "id": "itcog_AI타임스_cf2ed3d925",
+    "axis": "IT회사 동향",
+    "name": "머스크 \"구글, 스페이스X 컴퓨팅 자원 추가 임대에 관심\"",
+    "sub": "",
+    "perProject": "",
+    "totalBudget": "-",
+    "ministry": "",
+    "agency": "AI타임스",
+    "deadline": "",
+    "pubDate": "2026-11-29",
+    "src": "AI타임스",
+    "region": "global",
+    "company": "구글",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=217903",
+    "tags": [
+      {
+        "text": "#AI타임스",
+        "type": "agency"
+      }
+    ],
+    "sz": "small",
+    "domain": []
+  },
+  {
     "id": "itcog_AI타임스_673f03d239",
     "axis": "IT회사 동향",
     "name": "바이트댄스, AI 에이전트 강화학습 도구 '라미나' 공개...GPU 사용 시간 64% 절감",
@@ -4004,150 +4009,6 @@
     "region": "global",
     "company": "텐센트",
     "url": "https://www.aitimes.com/news/articleView.html?idxno=217890",
-    "tags": [
-      {
-        "text": "#AI타임스",
-        "type": "agency"
-      },
-      {
-        "text": "#AI",
-        "type": "domain"
-      }
-    ],
-    "sz": "small",
-    "domain": [
-      "AI·피지컬AI R&D"
-    ]
-  },
-  {
-    "id": "itcog_AI타임스_157f771fa5",
-    "axis": "IT회사 동향",
-    "name": "무디스 \"젠슨 황 복귀로 엔비디아 불확실성 완화\"…신용등급 유지",
-    "sub": "",
-    "perProject": "",
-    "totalBudget": "-",
-    "ministry": "",
-    "agency": "AI타임스",
-    "deadline": "",
-    "pubDate": "2026-11-27",
-    "src": "AI타임스",
-    "region": "global",
-    "company": "엔비디아",
-    "url": "https://www.aitimes.com/news/articleView.html?idxno=217878",
-    "tags": [
-      {
-        "text": "#AI타임스",
-        "type": "agency"
-      }
-    ],
-    "sz": "small",
-    "domain": []
-  },
-  {
-    "id": "itcog_AI타임스_f35b8c1e35",
-    "axis": "IT회사 동향",
-    "name": "구글도 AI 수학 연구 경쟁 가세…소인수분해 34년 기록 경신 주장",
-    "sub": "",
-    "perProject": "",
-    "totalBudget": "-",
-    "ministry": "",
-    "agency": "AI타임스",
-    "deadline": "",
-    "pubDate": "2026-11-27",
-    "src": "AI타임스",
-    "region": "global",
-    "company": "구글",
-    "url": "https://www.aitimes.com/news/articleView.html?idxno=217867",
-    "tags": [
-      {
-        "text": "#AI타임스",
-        "type": "agency"
-      },
-      {
-        "text": "#AI",
-        "type": "domain"
-      }
-    ],
-    "sz": "small",
-    "domain": [
-      "AI·피지컬AI R&D"
-    ]
-  },
-  {
-    "id": "itcog_AI타임스_2892daf2ac",
-    "axis": "IT회사 동향",
-    "name": "애플, 미니맥스 AI 동반자 '토키' 앱스토어에서 삭제…아동 안전 논란",
-    "sub": "",
-    "perProject": "",
-    "totalBudget": "-",
-    "ministry": "",
-    "agency": "AI타임스",
-    "deadline": "",
-    "pubDate": "2026-11-27",
-    "src": "AI타임스",
-    "region": "global",
-    "company": "애플",
-    "url": "https://www.aitimes.com/news/articleView.html?idxno=217870",
-    "tags": [
-      {
-        "text": "#AI타임스",
-        "type": "agency"
-      },
-      {
-        "text": "#AI",
-        "type": "domain"
-      }
-    ],
-    "sz": "small",
-    "domain": [
-      "AI·피지컬AI R&D"
-    ]
-  },
-  {
-    "id": "itcog_AI타임스_6440ada90d",
-    "axis": "IT회사 동향",
-    "name": "중국 기업, 미국 법인 통해 엔비디아 첨단 AI 칩 확보…또 다른 규제 허점",
-    "sub": "",
-    "perProject": "",
-    "totalBudget": "-",
-    "ministry": "",
-    "agency": "AI타임스",
-    "deadline": "",
-    "pubDate": "2026-11-27",
-    "src": "AI타임스",
-    "region": "global",
-    "company": "엔비디아",
-    "url": "https://www.aitimes.com/news/articleView.html?idxno=217869",
-    "tags": [
-      {
-        "text": "#AI타임스",
-        "type": "agency"
-      },
-      {
-        "text": "#AI",
-        "type": "domain"
-      }
-    ],
-    "sz": "small",
-    "domain": [
-      "AI·피지컬AI R&D"
-    ]
-  },
-  {
-    "id": "itcog_AI타임스_046a232d10",
-    "axis": "IT회사 동향",
-    "name": "네덜란드 시민단체, 메타 AI 안경 판매 금지 요구…독일서도 법적 대응",
-    "sub": "",
-    "perProject": "",
-    "totalBudget": "-",
-    "ministry": "",
-    "agency": "AI타임스",
-    "deadline": "",
-    "pubDate": "2026-11-27",
-    "src": "AI타임스",
-    "region": "global",
-    "company": "메타",
-    "url": "https://www.aitimes.com/news/articleView.html?idxno=217865",
     "tags": [
       {
         "text": "#AI타임스",
