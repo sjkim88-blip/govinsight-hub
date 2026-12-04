@@ -895,105 +895,6 @@
     "domain": []
   },
   {
-    "id": "itcod_삼성SDS_1731a8e281",
-    "axis": "IT회사 동향",
-    "name": "삼성SDS, '2026 대한민국 정부혁신 박람회' 참가… 공공 AX 혁신 역량 선보인다",
-    "sub": "",
-    "perProject": "",
-    "totalBudget": "-",
-    "ministry": "",
-    "agency": "삼성SDS",
-    "deadline": "",
-    "pubDate": "2026-11-25",
-    "src": "삼성SDS",
-    "region": "domestic",
-    "company": "삼성SDS",
-    "url": "https://www.samsungsds.com/kr/news/ge-261125.html",
-    "tags": [
-      {
-        "text": "#삼성SDS",
-        "type": "agency"
-      },
-      {
-        "text": "#AX전환",
-        "type": "biztype"
-      }
-    ],
-    "sz": "small",
-    "domain": [
-      "AX/DX 솔루션 공급"
-    ]
-  },
-  {
-    "id": "itcod_포스코DX_f858ecd048",
-    "axis": "IT회사 동향",
-    "name": "포스코DX, AX 해커톤 시즌 2 개최… 직원들의 AI 아이디어, 사무실 넘어 사업 현장으로",
-    "sub": "",
-    "perProject": "",
-    "totalBudget": "-",
-    "ministry": "",
-    "agency": "포스코DX",
-    "deadline": "",
-    "pubDate": "2026-11-25",
-    "src": "포스코DX",
-    "region": "domestic",
-    "company": "포스코DX",
-    "url": "https://www.poscodx.com/kor/pr/newsRoomView.do?col=&sw=&page=&num=7135",
-    "tags": [
-      {
-        "text": "#포스코DX",
-        "type": "agency"
-      },
-      {
-        "text": "#AX전환",
-        "type": "biztype"
-      },
-      {
-        "text": "#철강",
-        "type": "domain"
-      },
-      {
-        "text": "#AI",
-        "type": "domain"
-      }
-    ],
-    "sz": "small",
-    "domain": [
-      "AX/DX 솔루션 공급",
-      "AI·피지컬AI R&D"
-    ]
-  },
-  {
-    "id": "itcod_코오롱베니트_a006160b9e",
-    "axis": "IT회사 동향",
-    "name": "코오롱베니트, Cohesity AI 데이터 어시스턴트 ‘가이아’...",
-    "sub": "",
-    "perProject": "",
-    "totalBudget": "-",
-    "ministry": "",
-    "agency": "코오롱베니트",
-    "deadline": "",
-    "pubDate": "2026-11-25",
-    "src": "코오롱베니트",
-    "region": "domestic",
-    "company": "코오롱베니트",
-    "url": "https://www.kolonbenit.com/pr-center/communityid/news/list.do",
-    "tags": [
-      {
-        "text": "#코오롱베니트",
-        "type": "agency"
-      },
-      {
-        "text": "#AI",
-        "type": "domain"
-      }
-    ],
-    "sz": "small",
-    "domain": [
-      "AI·피지컬AI R&D"
-    ]
-  },
-  {
     "id": "nrf_024777_1",
     "axis": "지원사업",
     "name": "리더연구 후속",
@@ -1272,20 +1173,33 @@
     "domain": []
   },
   {
-    "id": "bizinfo_pbln_000000000128235",
+    "id": "nrf_024762_2",
     "axis": "지원사업",
-    "name": "[강원] 속초시 2026년 4차 전시박람회 참가 지원사업 참가기업 추가 모집 공고",
-    "sub": "강원특별자치도",
+    "name": "(전문연구요원)세종과학펠로우십(복귀·유치트랙)",
+    "sub": "우수연구-세종과학펠로우십(복귀·유치트랙)",
     "perProject": "확인 필요",
     "totalBudget": "-",
-    "ministry": "중소벤처기업부",
-    "agency": "강원특별자치도경제진흥원",
+    "ministry": "과학기술정보통신부",
+    "agency": "한국연구재단",
     "deadline": "2026-12-10",
-    "src": "BIZINFO",
-    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000128235",
+    "src": "NRF",
+    "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do",
+    "post": {
+      "ancmId": "024762",
+      "bsnsYy": "2027",
+      "sorgnBsnsCd": "S050528",
+      "bsnsAncmSn": "2",
+      "ancmTurn": "1",
+      "hirkSorgnBsnsCd": "S000908",
+      "sorgnId": "10001"
+    },
     "tags": [
       {
-        "text": "#중기부",
+        "text": "#NRF",
+        "type": "agency"
+      },
+      {
+        "text": "#과기부",
         "type": "ministry"
       }
     ],
@@ -1293,130 +1207,61 @@
     "domain": []
   },
   {
-    "id": "bizinfo_pbln_000000000128234",
+    "id": "nipa_025137_2",
     "axis": "지원사업",
-    "name": "[경북] 2026년 2차 경북PRIDE기업  글로벌 비즈니스 스케일업 추가 모집 공고",
+    "name": "2026년 지역거점 AX 혁신 기술개발 사업 신규지원 대상과제 공고(응용 제품 AX R&D)",
+    "sub": "지역거점AX혁신기술개발(R&D)_(내역2)공정·응용 솔루션 AX R&D, (내역3)응용 제품 AX R&D_NRF, KEIT",
+    "perProject": "확인 필요",
+    "totalBudget": "-",
+    "ministry": "과학기술정보통신부",
+    "agency": "정보통신산업진흥원",
+    "deadline": "2026-12-10",
+    "src": "NIPA",
+    "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do",
+    "post": {
+      "ancmId": "025137",
+      "bsnsYy": "2026",
+      "sorgnBsnsCd": "S051647",
+      "bsnsAncmSn": "2",
+      "ancmTurn": "1",
+      "hirkSorgnBsnsCd": "S051612",
+      "sorgnId": "10036"
+    },
+    "tags": [
+      {
+        "text": "#NIPA",
+        "type": "agency"
+      },
+      {
+        "text": "#과기부",
+        "type": "ministry"
+      },
+      {
+        "text": "#기술개발",
+        "type": "biztype"
+      },
+      {
+        "text": "#AX전환",
+        "type": "biztype"
+      }
+    ],
+    "sz": "small",
+    "domain": [
+      "AX/DX 솔루션 공급"
+    ]
+  },
+  {
+    "id": "bizinfo_pbln_000000000128259",
+    "axis": "지원사업",
+    "name": "2026년 K-뷰티 수출 거점 육성사업 참여기업 추가 모집 공고",
     "sub": "경상북도",
     "perProject": "확인 필요",
     "totalBudget": "-",
     "ministry": "중소벤처기업부",
-    "agency": "경상북도경제진흥원",
-    "deadline": "2026-12-10",
-    "src": "BIZINFO",
-    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000128234",
-    "tags": [
-      {
-        "text": "#중기부",
-        "type": "ministry"
-      }
-    ],
-    "sz": "small",
-    "domain": []
-  },
-  {
-    "id": "bizinfo_pbln_000000000128233",
-    "axis": "지원사업",
-    "name": "2027년 창업중심대학 신규 주관기관 모집 공고",
-    "sub": "중소벤처기업부",
-    "perProject": "확인 필요",
-    "totalBudget": "-",
-    "ministry": "중소벤처기업부",
-    "agency": "창업진흥원",
-    "deadline": "2026-12-23",
-    "src": "BIZINFO",
-    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000128233",
-    "tags": [
-      {
-        "text": "#중기부",
-        "type": "ministry"
-      },
-      {
-        "text": "#주관기관모집",
-        "type": "role"
-      },
-      {
-        "text": "#주관기관",
-        "type": "role"
-      }
-    ],
-    "sz": "small",
-    "domain": []
-  },
-  {
-    "id": "bizinfo_pbln_000000000128232",
-    "axis": "지원사업",
-    "name": "2027년 글로벌 의료기기 수출상담회 (Global Medical Equipment Plaza, GMEP 2027) 참가기업 모집 공고",
-    "sub": "산업통상부",
-    "perProject": "확인 필요",
-    "totalBudget": "-",
-    "ministry": "중소벤처기업부",
-    "agency": "대한무역투자진흥공사",
+    "agency": "경북IT융합산업기술원",
     "deadline": "2026-12-08",
     "src": "BIZINFO",
-    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000128232",
-    "tags": [
-      {
-        "text": "#중기부",
-        "type": "ministry"
-      }
-    ],
-    "sz": "small",
-    "domain": []
-  },
-  {
-    "id": "bizinfo_pbln_000000000128231",
-    "axis": "지원사업",
-    "name": "2027년 상반기 무역상담회 참가업체 모집 공고",
-    "sub": "해양수산부",
-    "perProject": "확인 필요",
-    "totalBudget": "-",
-    "ministry": "중소벤처기업부",
-    "agency": "수협중앙회",
-    "deadline": "2026-12-28",
-    "src": "BIZINFO",
-    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000128231",
-    "tags": [
-      {
-        "text": "#중기부",
-        "type": "ministry"
-      }
-    ],
-    "sz": "small",
-    "domain": []
-  },
-  {
-    "id": "bizinfo_pbln_000000000128230",
-    "axis": "지원사업",
-    "name": "[대구] 2026년 3차 패션뷰인대구 디지털마케팅 지원 D-Fashion Brand Content Lab 참가 디자이너 및 패션업체 재모집 공고",
-    "sub": "대구광역시",
-    "perProject": "확인 필요",
-    "totalBudget": "-",
-    "ministry": "중소벤처기업부",
-    "agency": "대구경북패션사업협동조합",
-    "deadline": "2026-12-04",
-    "src": "BIZINFO",
-    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000128230",
-    "tags": [
-      {
-        "text": "#중기부",
-        "type": "ministry"
-      }
-    ],
-    "sz": "small",
-    "domain": []
-  },
-  {
-    "id": "bizinfo_pbln_000000000128229",
-    "axis": "지원사업",
-    "name": "[부산] 2026년 의료ㆍ헬스케어 스타트업 인큐베이터 조성사업 기술닥터(전문가컨설팅) 프로그램 참여 기업 모집 재공고",
-    "sub": "부산광역시",
-    "perProject": "확인 필요",
-    "totalBudget": "-",
-    "ministry": "중소벤처기업부",
-    "agency": "부산대학교병원",
-    "deadline": "2026-12-11",
-    "src": "BIZINFO",
-    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000128229",
+    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000128259",
     "tags": [
       {
         "text": "#중기부",
@@ -1431,17 +1276,17 @@
     "domain": []
   },
   {
-    "id": "bizinfo_pbln_000000000128227",
+    "id": "bizinfo_pbln_000000000128257",
     "axis": "지원사업",
-    "name": "[경기] 양평군 2026년 중소기업 온라인 플랫폼 마케팅 지원사업 매력양평몰 입점 기업 모집 공고",
-    "sub": "경기도",
+    "name": "[경남] 산청군 2026년 3차 외국인근로자 주거환경개선 지원사업 공고",
+    "sub": "경상남도",
     "perProject": "확인 필요",
     "totalBudget": "-",
     "ministry": "중소벤처기업부",
-    "agency": "경기테크노파크",
-    "deadline": "2026-12-02",
+    "agency": "기초자치단체",
+    "deadline": "2026-12-10",
     "src": "BIZINFO",
-    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000128227",
+    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000128257",
     "tags": [
       {
         "text": "#중기부",
@@ -1452,17 +1297,140 @@
     "domain": []
   },
   {
-    "id": "bizinfo_pbln_000000000128226",
+    "id": "bizinfo_pbln_000000000128254",
     "axis": "지원사업",
-    "name": "[울산] 2026년 자동차산업 미래차 전환을 위한 생태계 구축사업 수혜기업 모집 공고",
-    "sub": "울산광역시",
+    "name": "[경남] 사천시 2026년 해양수산 보조사업 신청 공고(인증부표 보급지원 추가 사업비)",
+    "sub": "경상남도",
     "perProject": "확인 필요",
     "totalBudget": "-",
     "ministry": "중소벤처기업부",
-    "agency": "울산테크노파크",
-    "deadline": "2026-12-31",
+    "agency": "기초자치단체",
+    "deadline": "2026-12-22",
     "src": "BIZINFO",
-    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000128226",
+    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000128254",
+    "tags": [
+      {
+        "text": "#중기부",
+        "type": "ministry"
+      },
+      {
+        "text": "#보급확산",
+        "type": "biztype"
+      },
+      {
+        "text": "#소재·에너지",
+        "type": "domain"
+      }
+    ],
+    "sz": "small",
+    "domain": []
+  },
+  {
+    "id": "bizinfo_pbln_000000000128253",
+    "axis": "지원사업",
+    "name": "[서울] 관악구 2026년 스마트기기 지원사업 신청접수 연장 공고",
+    "sub": "서울특별시",
+    "perProject": "확인 필요",
+    "totalBudget": "-",
+    "ministry": "중소벤처기업부",
+    "agency": "기초자치단체",
+    "deadline": "2026-12-09",
+    "src": "BIZINFO",
+    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000128253",
+    "tags": [
+      {
+        "text": "#중기부",
+        "type": "ministry"
+      }
+    ],
+    "sz": "small",
+    "domain": []
+  },
+  {
+    "id": "bizinfo_pbln_000000000128252",
+    "axis": "지원사업",
+    "name": "[서울] 강북구 착한가격업소 지정 신청 공고",
+    "sub": "서울특별시",
+    "perProject": "확인 필요",
+    "totalBudget": "-",
+    "ministry": "중소벤처기업부",
+    "agency": "기초자치단체",
+    "deadline": "2026-12-14",
+    "src": "BIZINFO",
+    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000128252",
+    "tags": [
+      {
+        "text": "#중기부",
+        "type": "ministry"
+      }
+    ],
+    "sz": "small",
+    "domain": []
+  },
+  {
+    "id": "bizinfo_pbln_000000000128250",
+    "axis": "지원사업",
+    "name": "[제주] 서귀포시 2027년 1분기 서귀포in정 입점업체 공개모집 공고",
+    "sub": "제주특별자치도",
+    "perProject": "확인 필요",
+    "totalBudget": "-",
+    "ministry": "중소벤처기업부",
+    "agency": "기초자치단체",
+    "deadline": "2026-12-15",
+    "src": "BIZINFO",
+    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000128250",
+    "tags": [
+      {
+        "text": "#중기부",
+        "type": "ministry"
+      }
+    ],
+    "sz": "small",
+    "domain": []
+  },
+  {
+    "id": "bizinfo_pbln_000000000128249",
+    "axis": "지원사업",
+    "name": "2026년 지역거점 AX 혁신 기술개발 사업 신규지원 대상과제 재공고(응용 제품 AX R&D)",
+    "sub": "산업통상부",
+    "perProject": "확인 필요",
+    "totalBudget": "-",
+    "ministry": "중소벤처기업부",
+    "agency": "대구디지털혁신진흥원",
+    "deadline": "2026-12-09",
+    "src": "BIZINFO",
+    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000128249",
+    "tags": [
+      {
+        "text": "#중기부",
+        "type": "ministry"
+      },
+      {
+        "text": "#기술개발",
+        "type": "biztype"
+      },
+      {
+        "text": "#AX전환",
+        "type": "biztype"
+      }
+    ],
+    "sz": "small",
+    "domain": [
+      "AX/DX 솔루션 공급"
+    ]
+  },
+  {
+    "id": "bizinfo_pbln_000000000128248",
+    "axis": "지원사업",
+    "name": "2026년 전남광주 e-모빌리티 수출활성화 기업지원 기업지원 프로그램 지원대상 모집 재공고",
+    "sub": "전남광주통합특별시",
+    "perProject": "확인 필요",
+    "totalBudget": "-",
+    "ministry": "중소벤처기업부",
+    "agency": "한국자동차연구원",
+    "deadline": "2026-12-08",
+    "src": "BIZINFO",
+    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000128248",
     "tags": [
       {
         "text": "#중기부",
@@ -1477,36 +1445,247 @@
     "domain": []
   },
   {
-    "id": "motir_71457",
+    "id": "bizinfo_pbln_000000000128247",
     "axis": "지원사업",
-    "name": "2026년 지역거점 AX 혁신 기술개발 사업 신규지원 대상과제 재공고",
-    "sub": "인공지능기계로봇과",
+    "name": "[경남] 2027년 프랑스 파리 복합소재 및 신소재 박람회 참가 지원사업 참가업체 모집 공고",
+    "sub": "경상남도",
     "perProject": "확인 필요",
     "totalBudget": "-",
-    "ministry": "산업통상자원부",
-    "agency": "",
-    "deadline": "2026-12-02",
-    "src": "산자부",
-    "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/71457/view",
+    "ministry": "중소벤처기업부",
+    "agency": "경남테크노파크",
+    "deadline": "2026-12-14",
+    "src": "BIZINFO",
+    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000128247",
     "tags": [
       {
-        "text": "#산자부",
+        "text": "#중기부",
         "type": "ministry"
       },
       {
-        "text": "#기술개발",
-        "type": "biztype"
-      },
-      {
-        "text": "#AX전환",
-        "type": "biztype"
+        "text": "#소재·에너지",
+        "type": "domain"
       }
     ],
     "sz": "small",
+    "domain": []
+  },
+  {
+    "id": "hk_202612037928",
+    "name": "아이폰·갤럭시를 10원에 판다고?…10년 만에 '역대급 세일'",
+    "sub": "",
+    "perProject": "",
+    "totalBudget": "-",
+    "ministry": "",
+    "agency": "한경",
+    "deadline": "",
+    "pubDate": "2026-12-04",
+    "src": "한경",
+    "url": "https://www.hankyung.com/article/202612037928g",
+    "tags": [
+      {
+        "text": "#한경",
+        "type": "agency"
+      }
+    ],
+    "axis": "산업별 뉴스",
+    "category": "반도체·전자",
+    "sz": "small",
+    "domain": []
+  },
+  {
+    "id": "hk_202612037796",
+    "name": "10만원이나 더 비싼데 불티…한국인들 지갑 연 '이 가전'",
+    "sub": "",
+    "perProject": "",
+    "totalBudget": "-",
+    "ministry": "",
+    "agency": "한경",
+    "deadline": "",
+    "pubDate": "2026-12-03",
+    "src": "한경",
+    "url": "https://www.hankyung.com/article/202612037796g",
+    "tags": [
+      {
+        "text": "#한경",
+        "type": "agency"
+      },
+      {
+        "text": "#반도체·전자",
+        "type": "domain"
+      }
+    ],
+    "axis": "산업별 뉴스",
+    "category": "반도체·전자",
+    "sz": "small",
+    "domain": []
+  },
+  {
+    "id": "hk_202612037656",
+    "name": "전화번호도 모르는데 어떻게…'삼성-넥슨' 깜짝 놀랄 신기술",
+    "sub": "",
+    "perProject": "",
+    "totalBudget": "-",
+    "ministry": "",
+    "agency": "한경",
+    "deadline": "",
+    "pubDate": "2026-12-03",
+    "src": "한경",
+    "url": "https://www.hankyung.com/article/202612037656g",
+    "tags": [
+      {
+        "text": "#한경",
+        "type": "agency"
+      }
+    ],
+    "axis": "산업별 뉴스",
+    "category": "반도체·전자",
+    "sz": "small",
+    "domain": []
+  },
+  {
+    "id": "hk_202612037621",
+    "name": "\"기술은 中보다 뛰어난데\"…삼성·LG에 날아든 서늘한 경고",
+    "sub": "",
+    "perProject": "",
+    "totalBudget": "-",
+    "ministry": "",
+    "agency": "한경",
+    "deadline": "",
+    "pubDate": "2026-12-03",
+    "src": "한경",
+    "url": "https://www.hankyung.com/article/202612037621g",
+    "tags": [
+      {
+        "text": "#한경",
+        "type": "agency"
+      }
+    ],
+    "axis": "산업별 뉴스",
+    "category": "반도체·전자",
+    "sz": "small",
+    "domain": []
+  },
+  {
+    "id": "hk_202612037763",
+    "name": "LG이노텍, 佛 아이데미아에 차세대 스마트 IC 기판 공급",
+    "sub": "",
+    "perProject": "",
+    "totalBudget": "-",
+    "ministry": "",
+    "agency": "한경",
+    "deadline": "",
+    "pubDate": "2026-12-03",
+    "src": "한경",
+    "url": "https://www.hankyung.com/article/202612037763i",
+    "tags": [
+      {
+        "text": "#한경",
+        "type": "agency"
+      }
+    ],
+    "axis": "산업별 뉴스",
+    "category": "반도체·전자",
+    "sz": "small",
+    "domain": []
+  },
+  {
+    "id": "hk_202612037702",
+    "name": "\"이틀 먼저 오세요\" 삼성 신제품 쏟아진다…사장단도 출격",
+    "sub": "",
+    "perProject": "",
+    "totalBudget": "-",
+    "ministry": "",
+    "agency": "한경",
+    "deadline": "",
+    "pubDate": "2026-12-03",
+    "src": "한경",
+    "url": "https://www.hankyung.com/article/202612037702g",
+    "tags": [
+      {
+        "text": "#한경",
+        "type": "agency"
+      }
+    ],
+    "axis": "산업별 뉴스",
+    "category": "반도체·전자",
+    "sz": "small",
+    "domain": []
+  },
+  {
+    "id": "hk_202612037436",
+    "name": "SK하이닉스, 美빅테크 전담조직 만든다…'맞춤형 AI 메모리' 승부수",
+    "sub": "",
+    "perProject": "",
+    "totalBudget": "-",
+    "ministry": "",
+    "agency": "한경",
+    "deadline": "",
+    "pubDate": "2026-12-03",
+    "src": "한경",
+    "url": "https://www.hankyung.com/article/202612037436g",
+    "tags": [
+      {
+        "text": "#한경",
+        "type": "agency"
+      },
+      {
+        "text": "#AI",
+        "type": "domain"
+      }
+    ],
+    "axis": "산업별 뉴스",
+    "category": "AI",
+    "sz": "small",
     "domain": [
-      "AX/DX 솔루션 공급",
       "AI·피지컬AI R&D"
     ]
+  },
+  {
+    "id": "hk_202612036528",
+    "name": "\"젠슨 황 영구적 사임\" 발칵…'초유의 사태' 경고 나왔다",
+    "sub": "",
+    "perProject": "",
+    "totalBudget": "-",
+    "ministry": "",
+    "agency": "한경",
+    "deadline": "",
+    "pubDate": "2026-12-03",
+    "src": "한경",
+    "url": "https://www.hankyung.com/article/202612036528g",
+    "tags": [
+      {
+        "text": "#한경",
+        "type": "agency"
+      }
+    ],
+    "axis": "산업별 뉴스",
+    "category": "반도체·전자",
+    "sz": "small",
+    "domain": []
+  },
+  {
+    "id": "hk_202612035906",
+    "name": "엔비디아 못 사게 막았더니…발등에 불 떨어진 中 베팅한 곳",
+    "sub": "",
+    "perProject": "",
+    "totalBudget": "-",
+    "ministry": "",
+    "agency": "한경",
+    "deadline": "",
+    "pubDate": "2026-12-03",
+    "src": "한경",
+    "url": "https://www.hankyung.com/article/202612035906g",
+    "tags": [
+      {
+        "text": "#한경",
+        "type": "agency"
+      }
+    ],
+    "axis": "IT회사 동향",
+    "region": "global",
+    "company": "엔비디아",
+    "sz": "small",
+    "domain": []
   },
   {
     "id": "hk_2026120254931",
@@ -2285,119 +2464,94 @@
     "domain": []
   },
   {
-    "id": "hk_202611274065",
-    "name": "'반도체 자립하겠다'는 인도…한국엔 오히려 기회인 이유",
+    "id": "hk_202612049404",
+    "name": "모셔널, 美 라스베이거스서 완전 무인 로보택시 상용 서비스 개시",
     "sub": "",
     "perProject": "",
     "totalBudget": "-",
     "ministry": "",
     "agency": "한경",
     "deadline": "",
-    "pubDate": "2026-11-27",
+    "pubDate": "2026-12-04",
     "src": "한경",
-    "url": "https://www.hankyung.com/article/202611274065g",
+    "url": "https://www.hankyung.com/article/202612049404g",
+    "tags": [
+      {
+        "text": "#한경",
+        "type": "agency"
+      }
+    ],
+    "axis": "산업별 뉴스",
+    "category": "모빌리티·자동차",
+    "sz": "small",
+    "domain": []
+  },
+  {
+    "id": "hk_202612048992",
+    "name": "청주~샤먼 하늘길 열렸다…이스타항공, 단독 노선 운항",
+    "sub": "",
+    "perProject": "",
+    "totalBudget": "-",
+    "ministry": "",
+    "agency": "한경",
+    "deadline": "",
+    "pubDate": "2026-12-04",
+    "src": "한경",
+    "url": "https://www.hankyung.com/article/202612048992g",
     "tags": [
       {
         "text": "#한경",
         "type": "agency"
       },
       {
-        "text": "#반도체·전자",
+        "text": "#소재·에너지",
         "type": "domain"
       }
     ],
     "axis": "산업별 뉴스",
-    "category": "반도체·전자",
+    "category": "소재·에너지",
     "sz": "small",
     "domain": []
   },
   {
-    "id": "hk_202611262967",
-    "name": "SK하닉 주주환원도 '역대급'…엔비디아보다 '45조' 더 쏜다",
+    "id": "hk_202612048779",
+    "name": "\"승무원 추천 통했다\"…파라타항공, 기내면세 매출 306% '껑충'",
     "sub": "",
     "perProject": "",
     "totalBudget": "-",
     "ministry": "",
     "agency": "한경",
     "deadline": "",
-    "pubDate": "2026-11-27",
+    "pubDate": "2026-12-04",
     "src": "한경",
-    "url": "https://www.hankyung.com/article/202611262967g",
-    "tags": [
-      {
-        "text": "#한경",
-        "type": "agency"
-      }
-    ],
-    "axis": "IT회사 동향",
-    "region": "global",
-    "company": "엔비디아",
-    "sz": "small",
-    "domain": []
-  },
-  {
-    "id": "hk_2026112631791",
-    "name": "\"화웨이, 차세대 HBM 기술 공개 눈앞\"",
-    "sub": "",
-    "perProject": "",
-    "totalBudget": "-",
-    "ministry": "",
-    "agency": "한경",
-    "deadline": "",
-    "pubDate": "2026-11-26",
-    "src": "한경",
-    "url": "https://www.hankyung.com/article/2026112631791",
-    "tags": [
-      {
-        "text": "#한경",
-        "type": "agency"
-      }
-    ],
-    "axis": "IT회사 동향",
-    "region": "global",
-    "company": "화웨이",
-    "sz": "small",
-    "domain": []
-  },
-  {
-    "id": "hk_2026112630891",
-    "name": "삼성전자, 대대적 조직 개편…\"메모리 개발체제 일원화\"",
-    "sub": "",
-    "perProject": "",
-    "totalBudget": "-",
-    "ministry": "",
-    "agency": "한경",
-    "deadline": "",
-    "pubDate": "2026-11-26",
-    "src": "한경",
-    "url": "https://www.hankyung.com/article/2026112630891",
+    "url": "https://www.hankyung.com/article/202612048779g",
     "tags": [
       {
         "text": "#한경",
         "type": "agency"
       },
       {
-        "text": "#반도체·전자",
+        "text": "#소재·에너지",
         "type": "domain"
       }
     ],
     "axis": "산업별 뉴스",
-    "category": "반도체·전자",
+    "category": "소재·에너지",
     "sz": "small",
     "domain": []
   },
   {
-    "id": "hk_2026112613631",
-    "name": "한국전기공사협회, 실적 없는 신생 업체 입찰 문턱 낮추고…몽골 총리 만나 기술·인력 교류 추진",
+    "id": "hk_202612037489",
+    "name": "기름때 묻은 車공장은 옛말…GV90 제조 현장 '대변신'",
     "sub": "",
     "perProject": "",
     "totalBudget": "-",
     "ministry": "",
     "agency": "한경",
     "deadline": "",
-    "pubDate": "2026-11-26",
+    "pubDate": "2026-12-04",
     "src": "한경",
-    "url": "https://www.hankyung.com/article/2026112613631",
+    "url": "https://www.hankyung.com/article/202612037489g",
     "tags": [
       {
         "text": "#한경",
@@ -2405,70 +2559,22 @@
       }
     ],
     "axis": "산업별 뉴스",
-    "category": "반도체·전자",
+    "category": "모빌리티·자동차",
     "sz": "small",
     "domain": []
   },
   {
-    "id": "hk_2026112621027",
-    "name": "'황의 귀환'에도 엔비디아 흔들…S&P 신용등급 강등 경고",
+    "id": "hk_202612038391",
+    "name": "GV90 직접 올라타더니 \"너무 좋다\"…한성숙 총리도 '감탄'",
     "sub": "",
     "perProject": "",
     "totalBudget": "-",
     "ministry": "",
     "agency": "한경",
     "deadline": "",
-    "pubDate": "2026-11-26",
+    "pubDate": "2026-12-03",
     "src": "한경",
-    "url": "https://www.hankyung.com/article/2026112621027",
-    "tags": [
-      {
-        "text": "#한경",
-        "type": "agency"
-      }
-    ],
-    "axis": "IT회사 동향",
-    "region": "global",
-    "company": "엔비디아",
-    "sz": "small",
-    "domain": []
-  },
-  {
-    "id": "hk_202611261642",
-    "name": "\"삼성·애플도 못 피한다\"…20만원 들고 폰 사러 갔다가 '날벼락'",
-    "sub": "",
-    "perProject": "",
-    "totalBudget": "-",
-    "ministry": "",
-    "agency": "한경",
-    "deadline": "",
-    "pubDate": "2026-11-26",
-    "src": "한경",
-    "url": "https://www.hankyung.com/article/202611261642g",
-    "tags": [
-      {
-        "text": "#한경",
-        "type": "agency"
-      }
-    ],
-    "axis": "IT회사 동향",
-    "region": "global",
-    "company": "애플",
-    "sz": "small",
-    "domain": []
-  },
-  {
-    "id": "hk_202611258833",
-    "name": "스마트폰 만들던 곳에 5조 베팅…삼성이 콕 찍은 '이 나라'",
-    "sub": "",
-    "perProject": "",
-    "totalBudget": "-",
-    "ministry": "",
-    "agency": "한경",
-    "deadline": "",
-    "pubDate": "2026-11-26",
-    "src": "한경",
-    "url": "https://www.hankyung.com/article/202611258833g",
+    "url": "https://www.hankyung.com/article/202612038391H",
     "tags": [
       {
         "text": "#한경",
@@ -2476,22 +2582,76 @@
       }
     ],
     "axis": "산업별 뉴스",
-    "category": "반도체·전자",
+    "category": "모빌리티·자동차",
     "sz": "small",
     "domain": []
   },
   {
-    "id": "hk_2026112502331",
-    "name": "류진 한경협 회장, 3연임 도전 시사",
+    "id": "hk_2026120382721",
+    "name": "현대차 30년 만에 국내 신공장…\"울산을 전기차 심장으로\"",
     "sub": "",
     "perProject": "",
     "totalBudget": "-",
     "ministry": "",
     "agency": "한경",
     "deadline": "",
-    "pubDate": "2026-11-25",
+    "pubDate": "2026-12-03",
     "src": "한경",
-    "url": "https://www.hankyung.com/article/2026112502331",
+    "url": "https://www.hankyung.com/article/2026120382721",
+    "tags": [
+      {
+        "text": "#한경",
+        "type": "agency"
+      },
+      {
+        "text": "#모빌리티·자동차",
+        "type": "domain"
+      }
+    ],
+    "axis": "산업별 뉴스",
+    "category": "모빌리티·자동차",
+    "sz": "small",
+    "domain": []
+  },
+  {
+    "id": "hk_2026120382381",
+    "name": "로봇 546대가 GV90 뚝딱 만든다…현대차의 '2.6조 승부수'",
+    "sub": "",
+    "perProject": "",
+    "totalBudget": "-",
+    "ministry": "",
+    "agency": "한경",
+    "deadline": "",
+    "pubDate": "2026-12-03",
+    "src": "한경",
+    "url": "https://www.hankyung.com/article/2026120382381",
+    "tags": [
+      {
+        "text": "#한경",
+        "type": "agency"
+      },
+      {
+        "text": "#AI",
+        "type": "domain"
+      }
+    ],
+    "axis": "산업별 뉴스",
+    "category": "AI",
+    "sz": "small",
+    "domain": []
+  },
+  {
+    "id": "hk_2026120382401",
+    "name": "쏘렌토도 그랜저도 밀렸다…올해 9만대 팔린 '이 車' 정체",
+    "sub": "",
+    "perProject": "",
+    "totalBudget": "-",
+    "ministry": "",
+    "agency": "한경",
+    "deadline": "",
+    "pubDate": "2026-12-03",
+    "src": "한경",
+    "url": "https://www.hankyung.com/article/2026120382401",
     "tags": [
       {
         "text": "#한경",
@@ -2499,13 +2659,190 @@
       }
     ],
     "axis": "산업별 뉴스",
-    "category": "반도체·전자",
+    "category": "모빌리티·자동차",
+    "sz": "small",
+    "domain": []
+  },
+  {
+    "id": "hk_202612037234",
+    "name": "BMW 작정했구나…\"독일에서도 이렇게 싸게 안 팔아요\"",
+    "sub": "",
+    "perProject": "",
+    "totalBudget": "-",
+    "ministry": "",
+    "agency": "한경",
+    "deadline": "",
+    "pubDate": "2026-12-03",
+    "src": "한경",
+    "url": "https://www.hankyung.com/article/202612037234g",
+    "tags": [
+      {
+        "text": "#한경",
+        "type": "agency"
+      }
+    ],
+    "axis": "산업별 뉴스",
+    "category": "모빌리티·자동차",
+    "sz": "small",
+    "domain": []
+  },
+  {
+    "id": "hk_202612037895",
+    "name": "통합 대한항공 사장에 송보영 아시아나 대표…임원 25명 승진 인사",
+    "sub": "",
+    "perProject": "",
+    "totalBudget": "-",
+    "ministry": "",
+    "agency": "한경",
+    "deadline": "",
+    "pubDate": "2026-12-03",
+    "src": "한경",
+    "url": "https://www.hankyung.com/article/202612037895g",
+    "tags": [
+      {
+        "text": "#한경",
+        "type": "agency"
+      },
+      {
+        "text": "#소재·에너지",
+        "type": "domain"
+      }
+    ],
+    "axis": "산업별 뉴스",
+    "category": "소재·에너지",
+    "sz": "small",
+    "domain": []
+  },
+  {
+    "id": "hk_202612037028",
+    "name": "정의선 회장 \"전기차 구매 부담 낮추고 협력사와 상생하겠다\"",
+    "sub": "",
+    "perProject": "",
+    "totalBudget": "-",
+    "ministry": "",
+    "agency": "한경",
+    "deadline": "",
+    "pubDate": "2026-12-03",
+    "src": "한경",
+    "url": "https://www.hankyung.com/article/202612037028g",
+    "tags": [
+      {
+        "text": "#한경",
+        "type": "agency"
+      },
+      {
+        "text": "#모빌리티·자동차",
+        "type": "domain"
+      }
+    ],
+    "axis": "산업별 뉴스",
+    "category": "모빌리티·자동차",
+    "sz": "small",
+    "domain": []
+  },
+  {
+    "id": "hk_202612036812",
+    "name": "\"BMW·벤츠 합쳐도 못 이겼다\"…한국서 불티나게 팔린 車",
+    "sub": "",
+    "perProject": "",
+    "totalBudget": "-",
+    "ministry": "",
+    "agency": "한경",
+    "deadline": "",
+    "pubDate": "2026-12-03",
+    "src": "한경",
+    "url": "https://www.hankyung.com/article/202612036812g",
+    "tags": [
+      {
+        "text": "#한경",
+        "type": "agency"
+      }
+    ],
+    "axis": "산업별 뉴스",
+    "category": "모빌리티·자동차",
+    "sz": "small",
+    "domain": []
+  },
+  {
+    "id": "hk_202612036101",
+    "name": "전기차 승부수 띄운 정의선…2조6000억 쏟아부었다",
+    "sub": "",
+    "perProject": "",
+    "totalBudget": "-",
+    "ministry": "",
+    "agency": "한경",
+    "deadline": "",
+    "pubDate": "2026-12-03",
+    "src": "한경",
+    "url": "https://www.hankyung.com/article/202612036101g",
+    "tags": [
+      {
+        "text": "#한경",
+        "type": "agency"
+      },
+      {
+        "text": "#모빌리티·자동차",
+        "type": "domain"
+      }
+    ],
+    "axis": "산업별 뉴스",
+    "category": "모빌리티·자동차",
+    "sz": "small",
+    "domain": []
+  },
+  {
+    "id": "hk_202612036278",
+    "name": "車 업계 \"전기차 국내생산세액공제 국회 본회의 통과 환영\"",
+    "sub": "",
+    "perProject": "",
+    "totalBudget": "-",
+    "ministry": "",
+    "agency": "한경",
+    "deadline": "",
+    "pubDate": "2026-12-03",
+    "src": "한경",
+    "url": "https://www.hankyung.com/article/202612036278g",
+    "tags": [
+      {
+        "text": "#한경",
+        "type": "agency"
+      },
+      {
+        "text": "#모빌리티·자동차",
+        "type": "domain"
+      }
+    ],
+    "axis": "산업별 뉴스",
+    "category": "모빌리티·자동차",
+    "sz": "small",
+    "domain": []
+  },
+  {
+    "id": "hk_202612036241",
+    "name": "\"앞뒤 조명 새롭네\"…현대차 더 뉴 싼타페 티저 공개",
+    "sub": "",
+    "perProject": "",
+    "totalBudget": "-",
+    "ministry": "",
+    "agency": "한경",
+    "deadline": "",
+    "pubDate": "2026-12-03",
+    "src": "한경",
+    "url": "https://www.hankyung.com/article/202612036241g",
+    "tags": [
+      {
+        "text": "#한경",
+        "type": "agency"
+      }
+    ],
+    "axis": "산업별 뉴스",
+    "category": "모빌리티·자동차",
     "sz": "small",
     "domain": []
   },
   {
     "id": "hk_202612012185",
-    "name": "슈주 은혁 \"포르쉐 팔고 탄다\"는데…천만원대 '이 차' 불티",
+    "name": "슈주 은혁도 \"포르쉐 팔고 탄다\"…1000만원대 '이 車' 불티",
     "sub": "",
     "perProject": "",
     "totalBudget": "-",
@@ -3111,44 +3448,17 @@
     "domain": []
   },
   {
-    "id": "hk_202611308235",
-    "name": "방사성 폐기물 시설 점검하는 네바퀴 로봇…현대차 모베드 출격",
+    "id": "hk_202612038070",
+    "name": "통합 대한항공, 항공편 1.5배로…인천 환승·화물 시너지 노린다",
     "sub": "",
     "perProject": "",
     "totalBudget": "-",
     "ministry": "",
     "agency": "한경",
     "deadline": "",
-    "pubDate": "2026-11-30",
+    "pubDate": "2026-12-03",
     "src": "한경",
-    "url": "https://www.hankyung.com/article/202611308235g",
-    "tags": [
-      {
-        "text": "#한경",
-        "type": "agency"
-      },
-      {
-        "text": "#AI",
-        "type": "domain"
-      }
-    ],
-    "axis": "산업별 뉴스",
-    "category": "AI",
-    "sz": "small",
-    "domain": []
-  },
-  {
-    "id": "hk_202611308005",
-    "name": "제주항공 단독 노선 '흥행'…평균 탑승률 80% 후반에 신규 취항까지",
-    "sub": "",
-    "perProject": "",
-    "totalBudget": "-",
-    "ministry": "",
-    "agency": "한경",
-    "deadline": "",
-    "pubDate": "2026-11-30",
-    "src": "한경",
-    "url": "https://www.hankyung.com/article/202611308005g",
+    "url": "https://www.hankyung.com/article/202612038070i",
     "tags": [
       {
         "text": "#한경",
@@ -3165,305 +3475,79 @@
     "domain": []
   },
   {
-    "id": "hk_202611273606",
-    "name": "\"3900만원이나 차이 나는데\"…벤츠 전기차 타보니 '반전'",
+    "id": "hk_2026120382331",
+    "name": "10년 전에 퇴직했는데…뜻밖에 날아온 문자 한 통에 '뭉클'",
     "sub": "",
     "perProject": "",
     "totalBudget": "-",
     "ministry": "",
     "agency": "한경",
     "deadline": "",
-    "pubDate": "2026-11-30",
+    "pubDate": "2026-12-03",
     "src": "한경",
-    "url": "https://www.hankyung.com/article/202611273606g",
+    "url": "https://www.hankyung.com/article/2026120382331",
+    "tags": [
+      {
+        "text": "#한경",
+        "type": "agency"
+      }
+    ],
+    "axis": "산업별 뉴스",
+    "category": "소재·에너지",
+    "sz": "small",
+    "domain": []
+  },
+  {
+    "id": "hk_2026120382321",
+    "name": "HD한국조선해양, LNG운반선 3척 1조원에 수주",
+    "sub": "",
+    "perProject": "",
+    "totalBudget": "-",
+    "ministry": "",
+    "agency": "한경",
+    "deadline": "",
+    "pubDate": "2026-12-03",
+    "src": "한경",
+    "url": "https://www.hankyung.com/article/2026120382321",
     "tags": [
       {
         "text": "#한경",
         "type": "agency"
       },
       {
-        "text": "#모빌리티·자동차",
+        "text": "#소재·에너지",
         "type": "domain"
       }
     ],
     "axis": "산업별 뉴스",
-    "category": "모빌리티·자동차",
+    "category": "소재·에너지",
     "sz": "small",
     "domain": []
   },
   {
-    "id": "hk_2026112972561",
-    "name": "현대글로비스, 車 1만대 싣는 '세계 최대 운반선' 투입",
+    "id": "hk_2026120382351",
+    "name": "대한항공 사장에 송보영 아시아나항공 대표",
     "sub": "",
     "perProject": "",
     "totalBudget": "-",
     "ministry": "",
     "agency": "한경",
     "deadline": "",
-    "pubDate": "2026-11-29",
+    "pubDate": "2026-12-03",
     "src": "한경",
-    "url": "https://www.hankyung.com/article/2026112972561",
+    "url": "https://www.hankyung.com/article/2026120382351",
     "tags": [
       {
         "text": "#한경",
         "type": "agency"
-      }
-    ],
-    "axis": "산업별 뉴스",
-    "category": "모빌리티·자동차",
-    "sz": "small",
-    "domain": []
-  },
-  {
-    "id": "hk_202611275204",
-    "name": "\"한때 100만대 넘게 팔았는데\"…현대차, 중국서 다시 승부수",
-    "sub": "",
-    "perProject": "",
-    "totalBudget": "-",
-    "ministry": "",
-    "agency": "한경",
-    "deadline": "",
-    "pubDate": "2026-11-29",
-    "src": "한경",
-    "url": "https://www.hankyung.com/article/202611275204g",
-    "tags": [
+      },
       {
-        "text": "#한경",
-        "type": "agency"
+        "text": "#소재·에너지",
+        "type": "domain"
       }
     ],
     "axis": "산업별 뉴스",
-    "category": "모빌리티·자동차",
-    "sz": "small",
-    "domain": []
-  },
-  {
-    "id": "hk_202611274274",
-    "name": "금요일 퇴근하고 바로 상하이 간다…강원도민에 '희소식'",
-    "sub": "",
-    "perProject": "",
-    "totalBudget": "-",
-    "ministry": "",
-    "agency": "한경",
-    "deadline": "",
-    "pubDate": "2026-11-28",
-    "src": "한경",
-    "url": "https://www.hankyung.com/article/202611274274g",
-    "tags": [
-      {
-        "text": "#한경",
-        "type": "agency"
-      }
-    ],
-    "axis": "산업별 뉴스",
-    "category": "모빌리티·자동차",
-    "sz": "small",
-    "domain": []
-  },
-  {
-    "id": "hk_2026112754371",
-    "name": "재무·기획통 지고 현장·기술통 뜬다…신임 CEO 63%가 이공계",
-    "sub": "",
-    "perProject": "",
-    "totalBudget": "-",
-    "ministry": "",
-    "agency": "한경",
-    "deadline": "",
-    "pubDate": "2026-11-27",
-    "src": "한경",
-    "url": "https://www.hankyung.com/article/2026112754371",
-    "tags": [
-      {
-        "text": "#한경",
-        "type": "agency"
-      }
-    ],
-    "axis": "산업별 뉴스",
-    "category": "모빌리티·자동차",
-    "sz": "small",
-    "domain": []
-  },
-  {
-    "id": "hk_2026112754451",
-    "name": "2027 기업 마운드, '현장 에이스' 등판",
-    "sub": "",
-    "perProject": "",
-    "totalBudget": "-",
-    "ministry": "",
-    "agency": "한경",
-    "deadline": "",
-    "pubDate": "2026-11-27",
-    "src": "한경",
-    "url": "https://www.hankyung.com/article/2026112754451",
-    "tags": [
-      {
-        "text": "#한경",
-        "type": "agency"
-      }
-    ],
-    "axis": "산업별 뉴스",
-    "category": "모빌리티·자동차",
-    "sz": "small",
-    "domain": []
-  },
-  {
-    "id": "hk_2026112753431",
-    "name": "현대차, 소형 전기 SUV '아이오닉 M' 내년 中 출격",
-    "sub": "",
-    "perProject": "",
-    "totalBudget": "-",
-    "ministry": "",
-    "agency": "한경",
-    "deadline": "",
-    "pubDate": "2026-11-27",
-    "src": "한경",
-    "url": "https://www.hankyung.com/article/2026112753431",
-    "tags": [
-      {
-        "text": "#한경",
-        "type": "agency"
-      }
-    ],
-    "axis": "산업별 뉴스",
-    "category": "모빌리티·자동차",
-    "sz": "small",
-    "domain": []
-  },
-  {
-    "id": "hk_202611275036",
-    "name": "이노션, '대한민국 최고 크리에이티브 에이전시' 2년 연속 1위",
-    "sub": "",
-    "perProject": "",
-    "totalBudget": "-",
-    "ministry": "",
-    "agency": "한경",
-    "deadline": "",
-    "pubDate": "2026-11-27",
-    "src": "한경",
-    "url": "https://www.hankyung.com/article/202611275036g",
-    "tags": [
-      {
-        "text": "#한경",
-        "type": "agency"
-      }
-    ],
-    "axis": "산업별 뉴스",
-    "category": "모빌리티·자동차",
-    "sz": "small",
-    "domain": []
-  },
-  {
-    "id": "hk_202611273967",
-    "name": "\"24종 쏟아붓는다\"…현대차, 중국 시장 뒤집을 콘셉트카 공개",
-    "sub": "",
-    "perProject": "",
-    "totalBudget": "-",
-    "ministry": "",
-    "agency": "한경",
-    "deadline": "",
-    "pubDate": "2026-11-27",
-    "src": "한경",
-    "url": "https://www.hankyung.com/article/202611273967g",
-    "tags": [
-      {
-        "text": "#한경",
-        "type": "agency"
-      }
-    ],
-    "axis": "산업별 뉴스",
-    "category": "모빌리티·자동차",
-    "sz": "small",
-    "domain": []
-  },
-  {
-    "id": "hk_202611262646",
-    "name": "\"미국서 이렇게 잘 팔릴 줄은\"…현대차 '쌍두마차' 뜬다",
-    "sub": "",
-    "perProject": "",
-    "totalBudget": "-",
-    "ministry": "",
-    "agency": "한경",
-    "deadline": "",
-    "pubDate": "2026-11-27",
-    "src": "한경",
-    "url": "https://www.hankyung.com/article/202611262646g",
-    "tags": [
-      {
-        "text": "#한경",
-        "type": "agency"
-      }
-    ],
-    "axis": "산업별 뉴스",
-    "category": "모빌리티·자동차",
-    "sz": "small",
-    "domain": []
-  },
-  {
-    "id": "hk_2026112630911",
-    "name": "무뇨스·송호성 유임…모비스 사장에 백철승",
-    "sub": "",
-    "perProject": "",
-    "totalBudget": "-",
-    "ministry": "",
-    "agency": "한경",
-    "deadline": "",
-    "pubDate": "2026-11-26",
-    "src": "한경",
-    "url": "https://www.hankyung.com/article/2026112630911",
-    "tags": [
-      {
-        "text": "#한경",
-        "type": "agency"
-      }
-    ],
-    "axis": "산업별 뉴스",
-    "category": "모빌리티·자동차",
-    "sz": "small",
-    "domain": []
-  },
-  {
-    "id": "hk_202611262531",
-    "name": "통합 LCC '부산'에 둥지…\"김해공항 제2허브 도약 시동\"",
-    "sub": "",
-    "perProject": "",
-    "totalBudget": "-",
-    "ministry": "",
-    "agency": "한경",
-    "deadline": "",
-    "pubDate": "2026-11-26",
-    "src": "한경",
-    "url": "https://www.hankyung.com/article/202611262531g",
-    "tags": [
-      {
-        "text": "#한경",
-        "type": "agency"
-      }
-    ],
-    "axis": "산업별 뉴스",
-    "category": "모빌리티·자동차",
-    "sz": "small",
-    "domain": []
-  },
-  {
-    "id": "hk_202611261574",
-    "name": "현대차그룹, 완성차 '투톱' 지키고 계열사 수장 교체…'안정 속 쇄신'",
-    "sub": "",
-    "perProject": "",
-    "totalBudget": "-",
-    "ministry": "",
-    "agency": "한경",
-    "deadline": "",
-    "pubDate": "2026-11-26",
-    "src": "한경",
-    "url": "https://www.hankyung.com/article/202611261574g",
-    "tags": [
-      {
-        "text": "#한경",
-        "type": "agency"
-      }
-    ],
-    "axis": "산업별 뉴스",
-    "category": "모빌리티·자동차",
+    "category": "소재·에너지",
     "sz": "small",
     "domain": []
   },
@@ -3935,17 +4019,17 @@
     "domain": []
   },
   {
-    "id": "hk_2026112630851",
-    "name": "두산, 동대문 떠나 을지로에 신사옥",
+    "id": "hk_202612038247",
+    "name": "이동채 에코프로 창업주 \"어떤 환경서도 이익 내는 기업 돼야\"",
     "sub": "",
     "perProject": "",
     "totalBudget": "-",
     "ministry": "",
     "agency": "한경",
     "deadline": "",
-    "pubDate": "2026-11-26",
+    "pubDate": "2026-12-04",
     "src": "한경",
-    "url": "https://www.hankyung.com/article/2026112630851",
+    "url": "https://www.hankyung.com/article/202612038247i",
     "tags": [
       {
         "text": "#한경",
@@ -3953,53 +4037,7 @@
       }
     ],
     "axis": "산업별 뉴스",
-    "category": "소재·에너지",
-    "sz": "small",
-    "domain": []
-  },
-  {
-    "id": "hk_202611250461",
-    "name": "한화오션, 6800억 태국 호위함 수주 무산…우선협상대상자 지위 상실",
-    "sub": "",
-    "perProject": "",
-    "totalBudget": "-",
-    "ministry": "",
-    "agency": "한경",
-    "deadline": "",
-    "pubDate": "2026-11-25",
-    "src": "한경",
-    "url": "https://www.hankyung.com/article/202611250461i",
-    "tags": [
-      {
-        "text": "#한경",
-        "type": "agency"
-      }
-    ],
-    "axis": "산업별 뉴스",
-    "category": "소재·에너지",
-    "sz": "small",
-    "domain": []
-  },
-  {
-    "id": "hk_2026112502361",
-    "name": "GS '오너 4세' 허서홍, 리테일 사장으로 승진",
-    "sub": "",
-    "perProject": "",
-    "totalBudget": "-",
-    "ministry": "",
-    "agency": "한경",
-    "deadline": "",
-    "pubDate": "2026-11-25",
-    "src": "한경",
-    "url": "https://www.hankyung.com/article/2026112502361",
-    "tags": [
-      {
-        "text": "#한경",
-        "type": "agency"
-      }
-    ],
-    "axis": "산업별 뉴스",
-    "category": "소재·에너지",
+    "category": "석유화학",
     "sz": "small",
     "domain": []
   },
@@ -4112,43 +4150,53 @@
     "domain": []
   },
   {
-    "id": "hk_2026112630881",
-    "name": "HS효성, 안성훈·성낙양 사장 승진",
+    "id": "itcod_SKCC_b001c89225",
+    "axis": "IT회사 동향",
+    "name": "[Press Release] SK AX, 2027년 조직개편 및 임원인사 단행",
     "sub": "",
     "perProject": "",
     "totalBudget": "-",
     "ministry": "",
-    "agency": "한경",
+    "agency": "SK C&C",
     "deadline": "",
-    "pubDate": "2026-11-26",
-    "src": "한경",
-    "url": "https://www.hankyung.com/article/2026112630881",
+    "pubDate": "2026-12-03",
+    "src": "SK C&C",
+    "region": "domestic",
+    "company": "SK C&C",
+    "url": "https://www.skax.co.kr/company/news-room/20261203-1",
     "tags": [
       {
-        "text": "#한경",
+        "text": "#SK C&C",
         "type": "agency"
+      },
+      {
+        "text": "#AX전환",
+        "type": "biztype"
       }
     ],
-    "axis": "산업별 뉴스",
-    "category": "석유화학",
     "sz": "small",
-    "domain": []
+    "domain": [
+      "AX/DX 솔루션 공급"
+    ]
   },
   {
-    "id": "hk_2026112630781",
-    "name": "\"AI發 전력 호황은 이제 시작 단계\"…美 220조원 발전소 건설 러시",
+    "id": "itcod_한화시스템_389c4b748c",
+    "axis": "IT회사 동향",
+    "name": "한화시스템, ‘AI 디지털 트윈’ 기술로  스마트 발전소 구축한다",
     "sub": "",
     "perProject": "",
     "totalBudget": "-",
     "ministry": "",
-    "agency": "한경",
+    "agency": "한화시스템",
     "deadline": "",
-    "pubDate": "2026-11-26",
-    "src": "한경",
-    "url": "https://www.hankyung.com/article/2026112630781",
+    "pubDate": "2026-12-03",
+    "src": "한화시스템",
+    "region": "domestic",
+    "company": "한화시스템",
+    "url": "https://www.hanwhasystems.com/kr/prcenter/newsView.do?bbidx=842",
     "tags": [
       {
-        "text": "#한경",
+        "text": "#한화시스템",
         "type": "agency"
       },
       {
@@ -4156,74 +4204,26 @@
         "type": "domain"
       }
     ],
-    "axis": "산업별 뉴스",
-    "category": "AI",
     "sz": "small",
     "domain": [
       "AI·피지컬AI R&D"
     ]
   },
   {
-    "id": "hk_2026112630801",
-    "name": "美 전력난, 트럼프 리쇼어링 정책이 촉발",
-    "sub": "",
-    "perProject": "",
-    "totalBudget": "-",
-    "ministry": "",
-    "agency": "한경",
-    "deadline": "",
-    "pubDate": "2026-11-26",
-    "src": "한경",
-    "url": "https://www.hankyung.com/article/2026112630801",
-    "tags": [
-      {
-        "text": "#한경",
-        "type": "agency"
-      }
-    ],
-    "axis": "산업별 뉴스",
-    "category": "석유화학",
-    "sz": "small",
-    "domain": []
-  },
-  {
-    "id": "hk_2026112502371",
-    "name": "에쓰오일, 9조 들인 초대형 석화단지 완공",
-    "sub": "",
-    "perProject": "",
-    "totalBudget": "-",
-    "ministry": "",
-    "agency": "한경",
-    "deadline": "",
-    "pubDate": "2026-11-25",
-    "src": "한경",
-    "url": "https://www.hankyung.com/article/2026112502371",
-    "tags": [
-      {
-        "text": "#한경",
-        "type": "agency"
-      }
-    ],
-    "axis": "산업별 뉴스",
-    "category": "석유화학",
-    "sz": "small",
-    "domain": []
-  },
-  {
-    "id": "itcog_전자신문_d20d2bd713",
+    "id": "itcog_전자신문_0131d03c46",
     "axis": "IT회사 동향",
-    "name": "삼성화재 위탁업체 메타엠 해킹…고객 18명 휴대전화번호 유출",
+    "name": "젠슨 황, “트럼프와 엔비디아 주식투자 논의한적 없어”",
     "sub": "",
     "perProject": "",
     "totalBudget": "-",
     "ministry": "",
     "agency": "전자신문",
     "deadline": "",
-    "pubDate": "2026-12-02",
+    "pubDate": "2026-12-04",
     "src": "전자신문",
     "region": "global",
-    "company": "메타",
-    "url": "https://www.etnews.com/20261202000471",
+    "company": "엔비디아",
+    "url": "https://www.etnews.com/20261204000037",
     "tags": [
       {
         "text": "#전자신문",
@@ -4234,23 +4234,23 @@
     "domain": []
   },
   {
-    "id": "itcog_전자신문_01194ead52",
+    "id": "itcog_AI타임스_61046d22c0",
     "axis": "IT회사 동향",
-    "name": "메타 뮤즈, 이달 韓 상륙 …국내 AI 에이전트 시장 지각변동 예고",
+    "name": "오픈AI·앤트로픽 등 8개사 공동성명...\"암호화 체계 신속 전환해야\"",
     "sub": "",
     "perProject": "",
     "totalBudget": "-",
     "ministry": "",
-    "agency": "전자신문",
+    "agency": "AI타임스",
     "deadline": "",
-    "pubDate": "2026-12-02",
-    "src": "전자신문",
+    "pubDate": "2026-12-04",
+    "src": "AI타임스",
     "region": "global",
-    "company": "메타",
-    "url": "https://www.etnews.com/20261202000353",
+    "company": "오픈AI",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218082",
     "tags": [
       {
-        "text": "#전자신문",
+        "text": "#AI타임스",
         "type": "agency"
       },
       {
@@ -4264,33 +4264,9 @@
     ]
   },
   {
-    "id": "itcog_AI타임스_7f012e91e5",
+    "id": "itcog_AI타임스_26a7726500",
     "axis": "IT회사 동향",
-    "name": "[12월2일] 앤트로픽의 속도 조절, 구글에 추격할 시간 벌어줄까",
-    "sub": "",
-    "perProject": "",
-    "totalBudget": "-",
-    "ministry": "",
-    "agency": "AI타임스",
-    "deadline": "",
-    "pubDate": "2026-12-03",
-    "src": "AI타임스",
-    "region": "global",
-    "company": "구글",
-    "url": "https://www.aitimes.com/news/articleView.html?idxno=218012",
-    "tags": [
-      {
-        "text": "#AI타임스",
-        "type": "agency"
-      }
-    ],
-    "sz": "small",
-    "domain": []
-  },
-  {
-    "id": "itcog_AI타임스_87fc3389cc",
-    "axis": "IT회사 동향",
-    "name": "젠슨 황, GTC 깜짝 등장에 관객 환호...\"2주간 엔비디아가 그리웠다\"",
+    "name": "엔비디아 B300 서버 중국 암시장서 대당 40억원...미국의 최대 4배",
     "sub": "",
     "perProject": "",
     "totalBudget": "-",
@@ -4301,7 +4277,7 @@
     "src": "AI타임스",
     "region": "global",
     "company": "엔비디아",
-    "url": "https://www.aitimes.com/news/articleView.html?idxno=218044",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218077",
     "tags": [
       {
         "text": "#AI타임스",
@@ -4312,224 +4288,20 @@
     "domain": []
   },
   {
-    "id": "itcog_AI타임스_bbbac63e7e",
+    "id": "itcog_AI타임스_efff2567b2",
     "axis": "IT회사 동향",
-    "name": "구글, '셀젬마' 공개…100만회 가상 실험으로 암 치료 후보 발굴",
+    "name": "텐센트·알리바바·바이트댄스, 엔비디아 칩 예산 중국산으로 전환",
     "sub": "",
     "perProject": "",
     "totalBudget": "-",
     "ministry": "",
     "agency": "AI타임스",
     "deadline": "",
-    "pubDate": "2026-12-02",
-    "src": "AI타임스",
-    "region": "global",
-    "company": "구글",
-    "url": "https://www.aitimes.com/news/articleView.html?idxno=218025",
-    "tags": [
-      {
-        "text": "#AI타임스",
-        "type": "agency"
-      }
-    ],
-    "sz": "small",
-    "domain": []
-  },
-  {
-    "id": "itcog_AI타임스_67f9dc6ebd",
-    "axis": "IT회사 동향",
-    "name": "구글, AI 검색 '블랙박스' 개방…콘텐츠 클릭 수·클릭률 공개",
-    "sub": "",
-    "perProject": "",
-    "totalBudget": "-",
-    "ministry": "",
-    "agency": "AI타임스",
-    "deadline": "",
-    "pubDate": "2026-12-02",
-    "src": "AI타임스",
-    "region": "global",
-    "company": "구글",
-    "url": "https://www.aitimes.com/news/articleView.html?idxno=218029",
-    "tags": [
-      {
-        "text": "#AI타임스",
-        "type": "agency"
-      },
-      {
-        "text": "#AI",
-        "type": "domain"
-      }
-    ],
-    "sz": "small",
-    "domain": [
-      "AI·피지컬AI R&D"
-    ]
-  },
-  {
-    "id": "itcog_AI타임스_26e985ebf8",
-    "axis": "IT회사 동향",
-    "name": "오픈AI, '코덱스' 클라우드 환경에 브라우저·컴퓨터 조작 기능 추가",
-    "sub": "",
-    "perProject": "",
-    "totalBudget": "-",
-    "ministry": "",
-    "agency": "AI타임스",
-    "deadline": "",
-    "pubDate": "2026-12-02",
-    "src": "AI타임스",
-    "region": "global",
-    "company": "오픈AI",
-    "url": "https://www.aitimes.com/news/articleView.html?idxno=218036",
-    "tags": [
-      {
-        "text": "#AI타임스",
-        "type": "agency"
-      },
-      {
-        "text": "#AI",
-        "type": "domain"
-      }
-    ],
-    "sz": "small",
-    "domain": [
-      "AI·피지컬AI R&D"
-    ]
-  },
-  {
-    "id": "itcog_AI타임스_5fab29c147",
-    "axis": "IT회사 동향",
-    "name": "오픈AI, 올해 현금 소진 60조 전망...기존 예상치 80% 초과",
-    "sub": "",
-    "perProject": "",
-    "totalBudget": "-",
-    "ministry": "",
-    "agency": "AI타임스",
-    "deadline": "",
-    "pubDate": "2026-12-02",
-    "src": "AI타임스",
-    "region": "global",
-    "company": "오픈AI",
-    "url": "https://www.aitimes.com/news/articleView.html?idxno=218040",
-    "tags": [
-      {
-        "text": "#AI타임스",
-        "type": "agency"
-      },
-      {
-        "text": "#AI",
-        "type": "domain"
-      }
-    ],
-    "sz": "small",
-    "domain": [
-      "AI·피지컬AI R&D"
-    ]
-  },
-  {
-    "id": "itcog_AI타임스_e43978e562",
-    "axis": "IT회사 동향",
-    "name": "메타, 299달러 AI 기기 '뮤즈 참' 출시…AI 에이전트로 주문",
-    "sub": "",
-    "perProject": "",
-    "totalBudget": "-",
-    "ministry": "",
-    "agency": "AI타임스",
-    "deadline": "",
-    "pubDate": "2026-12-02",
-    "src": "AI타임스",
-    "region": "global",
-    "company": "메타",
-    "url": "https://www.aitimes.com/news/articleView.html?idxno=218037",
-    "tags": [
-      {
-        "text": "#AI타임스",
-        "type": "agency"
-      },
-      {
-        "text": "#AI",
-        "type": "domain"
-      }
-    ],
-    "sz": "small",
-    "domain": [
-      "AI·피지컬AI R&D"
-    ]
-  },
-  {
-    "id": "itcog_AI타임스_3d7dd8cb3e",
-    "axis": "IT회사 동향",
-    "name": "앤트로픽, 애플워치용 '클로드' 출시...오픈AI보다 앞서",
-    "sub": "",
-    "perProject": "",
-    "totalBudget": "-",
-    "ministry": "",
-    "agency": "AI타임스",
-    "deadline": "",
-    "pubDate": "2026-12-02",
-    "src": "AI타임스",
-    "region": "global",
-    "company": "애플",
-    "url": "https://www.aitimes.com/news/articleView.html?idxno=218031",
-    "tags": [
-      {
-        "text": "#AI타임스",
-        "type": "agency"
-      },
-      {
-        "text": "#AI",
-        "type": "domain"
-      }
-    ],
-    "sz": "small",
-    "domain": [
-      "AI·피지컬AI R&D"
-    ]
-  },
-  {
-    "id": "itcog_AI타임스_4082c0f30e",
-    "axis": "IT회사 동향",
-    "name": "미국 8개 주 학부모, 구글에 집단소송...\"학교 AI 도입 강제\"",
-    "sub": "",
-    "perProject": "",
-    "totalBudget": "-",
-    "ministry": "",
-    "agency": "AI타임스",
-    "deadline": "",
-    "pubDate": "2026-12-02",
-    "src": "AI타임스",
-    "region": "global",
-    "company": "구글",
-    "url": "https://www.aitimes.com/news/articleView.html?idxno=218032",
-    "tags": [
-      {
-        "text": "#AI타임스",
-        "type": "agency"
-      },
-      {
-        "text": "#AI",
-        "type": "domain"
-      }
-    ],
-    "sz": "small",
-    "domain": [
-      "AI·피지컬AI R&D"
-    ]
-  },
-  {
-    "id": "itcog_AI타임스_13e212b150",
-    "axis": "IT회사 동향",
-    "name": "메가스피드 내부 문건서 엔비디아칩 18조원 계약 확인…알리바바도 포함",
-    "sub": "",
-    "perProject": "",
-    "totalBudget": "-",
-    "ministry": "",
-    "agency": "AI타임스",
-    "deadline": "",
-    "pubDate": "2026-12-02",
+    "pubDate": "2026-12-03",
     "src": "AI타임스",
     "region": "global",
     "company": "엔비디아",
-    "url": "https://www.aitimes.com/news/articleView.html?idxno=218021",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218065",
     "tags": [
       {
         "text": "#AI타임스",
@@ -4540,27 +4312,111 @@
     "domain": []
   },
   {
-    "id": "itcog_AI타임스_c6198c5aaa",
+    "id": "itcog_AI타임스_9f6a62e36d",
     "axis": "IT회사 동향",
-    "name": "AMD, 웨이모와 다년간 반도체 협력 계약…자율주행 사업 확대",
+    "name": "알리바바, 대화 중에도 업무 수행하는 전이중 음성 AI 공개",
     "sub": "",
     "perProject": "",
     "totalBudget": "-",
     "ministry": "",
     "agency": "AI타임스",
     "deadline": "",
-    "pubDate": "2026-12-02",
+    "pubDate": "2026-12-03",
     "src": "AI타임스",
     "region": "global",
-    "company": "AMD",
-    "url": "https://www.aitimes.com/news/articleView.html?idxno=218041",
+    "company": "알리바바",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218079",
     "tags": [
       {
         "text": "#AI타임스",
         "type": "agency"
       },
       {
-        "text": "#반도체·전자",
+        "text": "#AI",
+        "type": "domain"
+      }
+    ],
+    "sz": "small",
+    "domain": [
+      "AI·피지컬AI R&D"
+    ]
+  },
+  {
+    "id": "itcog_AI타임스_09febc7664",
+    "axis": "IT회사 동향",
+    "name": "바이트댄스, 영상 생성 AI를 VR로 확대...새 헤드셋 출시",
+    "sub": "",
+    "perProject": "",
+    "totalBudget": "-",
+    "ministry": "",
+    "agency": "AI타임스",
+    "deadline": "",
+    "pubDate": "2026-12-03",
+    "src": "AI타임스",
+    "region": "global",
+    "company": "바이트댄스",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218080",
+    "tags": [
+      {
+        "text": "#AI타임스",
+        "type": "agency"
+      },
+      {
+        "text": "#AI",
+        "type": "domain"
+      }
+    ],
+    "sz": "small",
+    "domain": [
+      "AI·피지컬AI R&D"
+    ]
+  },
+  {
+    "id": "itcog_AI타임스_9a622cb456",
+    "axis": "IT회사 동향",
+    "name": "전 구글 수석 과학자 제프 딘, RSI 스타트업으로 시드 투자 1.6조 유치",
+    "sub": "",
+    "perProject": "",
+    "totalBudget": "-",
+    "ministry": "",
+    "agency": "AI타임스",
+    "deadline": "",
+    "pubDate": "2026-12-03",
+    "src": "AI타임스",
+    "region": "global",
+    "company": "구글",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218064",
+    "tags": [
+      {
+        "text": "#AI타임스",
+        "type": "agency"
+      }
+    ],
+    "sz": "small",
+    "domain": []
+  },
+  {
+    "id": "itcog_AI타임스_93e09d4147",
+    "axis": "IT회사 동향",
+    "name": "테슬라, 메모리 대역폭 문제로 'AI4.5' 폐기...자율주행 전략 차질",
+    "sub": "",
+    "perProject": "",
+    "totalBudget": "-",
+    "ministry": "",
+    "agency": "AI타임스",
+    "deadline": "",
+    "pubDate": "2026-12-03",
+    "src": "AI타임스",
+    "region": "global",
+    "company": "테슬라",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218063",
+    "tags": [
+      {
+        "text": "#AI타임스",
+        "type": "agency"
+      },
+      {
+        "text": "#AI",
         "type": "domain"
       },
       {
@@ -4569,47 +4425,25 @@
       }
     ],
     "sz": "small",
-    "domain": []
+    "domain": [
+      "AI·피지컬AI R&D"
+    ]
   },
   {
-    "id": "itcog_AI타임스_0265d744ae",
+    "id": "itcog_AI타임스_37fe561ae0",
     "axis": "IT회사 동향",
-    "name": "엔비디아, 차세대 오픈 모델 '네모트론 4' 발표...내년 초 출시",
+    "name": "메타 AI 영상 제작 솔루션 '드림 렌더', 국내 시장 본격 진출",
     "sub": "",
     "perProject": "",
     "totalBudget": "-",
     "ministry": "",
     "agency": "AI타임스",
     "deadline": "",
-    "pubDate": "2026-12-02",
+    "pubDate": "2026-12-03",
     "src": "AI타임스",
     "region": "global",
-    "company": "엔비디아",
-    "url": "https://www.aitimes.com/news/articleView.html?idxno=218018",
-    "tags": [
-      {
-        "text": "#AI타임스",
-        "type": "agency"
-      }
-    ],
-    "sz": "small",
-    "domain": []
-  },
-  {
-    "id": "itcog_AI타임스_1dfd4ccac2",
-    "axis": "IT회사 동향",
-    "name": "엔비디아, 경쟁사 세레브라스와 손잡고 AI 추론 가속",
-    "sub": "",
-    "perProject": "",
-    "totalBudget": "-",
-    "ministry": "",
-    "agency": "AI타임스",
-    "deadline": "",
-    "pubDate": "2026-12-02",
-    "src": "AI타임스",
-    "region": "global",
-    "company": "엔비디아",
-    "url": "https://www.aitimes.com/news/articleView.html?idxno=218017",
+    "company": "메타",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218072",
     "tags": [
       {
         "text": "#AI타임스",
@@ -4626,20 +4460,20 @@
     ]
   },
   {
-    "id": "itcog_AI타임스_de3ff4d053",
+    "id": "itcog_AI타임스_ecb6a20d82",
     "axis": "IT회사 동향",
-    "name": "엔비디아, 스페이스X와 우주 데이터센터용 슈퍼컴퓨터 공개",
+    "name": "오픈AI, 스페이스X '그록 빌드' 모델 공급 중단 철회...새 계약 체결",
     "sub": "",
     "perProject": "",
     "totalBudget": "-",
     "ministry": "",
     "agency": "AI타임스",
     "deadline": "",
-    "pubDate": "2026-12-02",
+    "pubDate": "2026-12-03",
     "src": "AI타임스",
     "region": "global",
-    "company": "엔비디아",
-    "url": "https://www.aitimes.com/news/articleView.html?idxno=218016",
+    "company": "오픈AI",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218054",
     "tags": [
       {
         "text": "#AI타임스",
@@ -4651,54 +4485,158 @@
       }
     ],
     "sz": "small",
-    "domain": []
+    "domain": [
+      "AI·피지컬AI R&D"
+    ]
   },
   {
-    "id": "itcog_AI타임스_98983e8fb0",
+    "id": "itcog_AI타임스_c71e2e57e1",
     "axis": "IT회사 동향",
-    "name": "아마존, 1.1조 매개변수 '에르고' 공개...\"오픈모델 코딩 1~2위\"",
+    "name": "오픈AI, 자체 AI 칩 '할라페뇨' 첫 상용 배치 추진...300MW 규모",
     "sub": "",
     "perProject": "",
     "totalBudget": "-",
     "ministry": "",
     "agency": "AI타임스",
     "deadline": "",
-    "pubDate": "2026-12-02",
+    "pubDate": "2026-12-03",
     "src": "AI타임스",
     "region": "global",
-    "company": "아마존",
-    "url": "https://www.aitimes.com/news/articleView.html?idxno=218011",
+    "company": "오픈AI",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218070",
     "tags": [
       {
         "text": "#AI타임스",
         "type": "agency"
+      },
+      {
+        "text": "#AI",
+        "type": "domain"
       }
     ],
     "sz": "small",
-    "domain": []
+    "domain": [
+      "AI·피지컬AI R&D"
+    ]
   },
   {
-    "id": "itcog_AI타임스_a2ad97b481",
+    "id": "itcog_AI타임스_0ccd9bab86",
     "axis": "IT회사 동향",
-    "name": "트럼프, 인텔 이어 엔비디아 지분도 인수 검토",
+    "name": "AWS, '클로드' 온프레미스로 첫 제공...오픈AI와도 협력 확대",
     "sub": "",
     "perProject": "",
     "totalBudget": "-",
     "ministry": "",
     "agency": "AI타임스",
     "deadline": "",
-    "pubDate": "2026-12-02",
+    "pubDate": "2026-12-03",
     "src": "AI타임스",
     "region": "global",
-    "company": "엔비디아",
-    "url": "https://www.aitimes.com/news/articleView.html?idxno=218008",
+    "company": "오픈AI",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218062",
     "tags": [
       {
         "text": "#AI타임스",
         "type": "agency"
+      },
+      {
+        "text": "#AI",
+        "type": "domain"
       }
     ],
     "sz": "small",
-    "domain": []
+    "domain": [
+      "AI·피지컬AI R&D"
+    ]
+  },
+  {
+    "id": "itcog_AI타임스_2f032887be",
+    "axis": "IT회사 동향",
+    "name": "구글, '제미나이 4 라이브' 공개...오픈AI 음성 모델 가격의 5분의 1",
+    "sub": "",
+    "perProject": "",
+    "totalBudget": "-",
+    "ministry": "",
+    "agency": "AI타임스",
+    "deadline": "",
+    "pubDate": "2026-12-03",
+    "src": "AI타임스",
+    "region": "global",
+    "company": "구글",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218059",
+    "tags": [
+      {
+        "text": "#AI타임스",
+        "type": "agency"
+      },
+      {
+        "text": "#AI",
+        "type": "domain"
+      }
+    ],
+    "sz": "small",
+    "domain": [
+      "AI·피지컬AI R&D"
+    ]
+  },
+  {
+    "id": "itcog_AI타임스_6344311670",
+    "axis": "IT회사 동향",
+    "name": "오픈AI, 챗GPT 유료 사용자 1억명 돌파...'닷츠'로 소비자 매출 확대",
+    "sub": "",
+    "perProject": "",
+    "totalBudget": "-",
+    "ministry": "",
+    "agency": "AI타임스",
+    "deadline": "",
+    "pubDate": "2026-12-03",
+    "src": "AI타임스",
+    "region": "global",
+    "company": "오픈AI",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218058",
+    "tags": [
+      {
+        "text": "#AI타임스",
+        "type": "agency"
+      },
+      {
+        "text": "#AI",
+        "type": "domain"
+      }
+    ],
+    "sz": "small",
+    "domain": [
+      "AI·피지컬AI R&D"
+    ]
+  },
+  {
+    "id": "itcog_AI타임스_aacf2be3ba",
+    "axis": "IT회사 동향",
+    "name": "오픈AI '닷츠', 올리브영·무신사 등 국내 8개사 연동...플러스 요금제 확대",
+    "sub": "",
+    "perProject": "",
+    "totalBudget": "-",
+    "ministry": "",
+    "agency": "AI타임스",
+    "deadline": "",
+    "pubDate": "2026-12-03",
+    "src": "AI타임스",
+    "region": "global",
+    "company": "오픈AI",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218051",
+    "tags": [
+      {
+        "text": "#AI타임스",
+        "type": "agency"
+      },
+      {
+        "text": "#AI",
+        "type": "domain"
+      }
+    ],
+    "sz": "small",
+    "domain": [
+      "AI·피지컬AI R&D"
+    ]
   }
 ]
